@@ -335,20 +335,20 @@ register_student(
 )
 
 ## 5 Move **additional_details before city (invalid)
-def register_student(roll_number, *subjects, **additional_details, city):
-    print(f"Roll Number: {roll_number}")
-    print(f"City: {city}")
-    print("Subjects:", subjects)
-    print("Additional Details:", additional_details)
+# def register_student(roll_number, *subjects, **additional_details, city): #city is a keyword-only parameter and must come after **additional_details. This will raise a SyntaxError.
+#     print(f"Roll Number: {roll_number}")
+#     print(f"City: {city}")
+#     print("Subjects:", subjects)
+#     print("Additional Details:", additional_details)
 
-register_student(
-    101,
-    "Python",
-    "AWS",
-    "Azure",
-    name="John Doe",
-    age=20,
-    course="Computer Science",
-    height=5.9,
-    city="Bangalore"
-)
+# register_student(
+#     101,
+#     "Python",
+#     "AWS",
+#     "Azure",
+#     name="John Doe",
+#     age=20,
+#     course="Computer Science",
+#     height=5.9,
+#     city="Bangalore"
+# )
