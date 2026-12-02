@@ -9,7 +9,7 @@
 
 from google import genai
  
-client = genai.Client(api_key="")
+client = genai.Client()
 
 interaction = client.interactions.create(
     model="gemini-3.1-flash-lite", 
@@ -39,7 +39,7 @@ print(interaction3.output_text)
 #now with help of functions
 
 from google import genai
-client = genai.Client(api_key="")
+client = genai.Client()
 
 def AI_Prompt(prompt):
     interaction5 = client.interactions.create(
@@ -60,7 +60,7 @@ print(result3)
 
 from google import genai
 
-client = genai.Client(api_key="")
+client = genai.Client()
 
 models= client.models.list()
 for model in models:
